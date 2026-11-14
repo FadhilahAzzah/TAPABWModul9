@@ -1,0 +1,10 @@
+{
+    "name": "sipustaka/buku",
+    "description": "Modul Buku SiPustaka",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Modules\\Buku\\": "app/"
+        }
+    }
+}

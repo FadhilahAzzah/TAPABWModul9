@@ -1,0 +1,9 @@
+{
+    "name": "UserManagement",
+    "alias": "usermanagement",
+    "description": "Modul UserManagement SiPustaka",
+    "keywords": [],
+    "priority": 0,
+    "providers": ["Modules\\UserManagement\\Providers\\UserManagementServiceProvider"],
+    "files": []
+}

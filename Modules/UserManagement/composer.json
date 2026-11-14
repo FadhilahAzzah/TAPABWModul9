@@ -1,0 +1,10 @@
+{
+    "name": "sipustaka/usermanagement",
+    "description": "Modul UserManagement SiPustaka",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Modules\\UserManagement\\": "app/"
+        }
+    }
+}

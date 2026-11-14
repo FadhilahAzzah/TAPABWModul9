@@ -1,0 +1,10 @@
+{
+    "name": "sipustaka/peminjaman",
+    "description": "Modul Peminjaman SiPustaka",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Modules\\Peminjaman\\": "app/"
+        }
+    }
+}
